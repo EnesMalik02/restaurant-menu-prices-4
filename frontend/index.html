@@ -3,15 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
-    <title>Your workspace</title>
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Olive & Ember: wood-fire cooking, our menu with prices, our story, opening hours and how to find us." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Olive & Ember · Wood-fire restaurant</title>
     <script>
       try {
-        const theme = localStorage.getItem("theme");
-        const dark =
-          theme === "dark" ||
-          (theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
-        document.documentElement.classList.toggle("dark", dark);
+        document.documentElement.classList.remove("dark");
       } catch {}
     </script>
   </head>

@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "file": "dining-hero.jpg",
+      "provider": "pixabay",
+      "id": "pixabay:8470536",
+      "photographer": "congerdesign",
+      "photographerUrl": "https://pixabay.com/users/congerdesign-509903/",
+      "pageUrl": "https://pixabay.com/photos/glasses-banquet-festive-celebration-8470536/",
+      "license": "Pixabay Content License",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "alt": "A laid dining table with glasses and a shared dish",
+      "addedAt": "2026-12-14T20:52:43.629Z"
+    }
+  ],
+  "footer": [
+    {
+      "text": "Images from Pixabay",
+      "url": "https://pixabay.com"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ export function AppProviders({ children, client }: { children: ReactNode; client
   const [queryClient] = useState(() => client ?? createQueryClient());
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider>{children}</ThemeProvider>
+      <ThemeProvider lightOnly>{children}</ThemeProvider>
     </QueryClientProvider>
   );
 }

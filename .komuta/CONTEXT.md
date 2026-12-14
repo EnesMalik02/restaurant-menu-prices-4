@@ -36,7 +36,19 @@ detail).
   the first visit, a reusable status list, the contact form with its inbox, and draft
   legal pages in Turkish and English filled from the business details.
 
-## Next
+## Built (first version)
+
+- Olive & Ember, an English-language wood-fire restaurant site: cream paper, charred ink, terracotta and olive; Fraunces + DM Sans; dotted price leaders and a glowing ember dot for today.
+- Pages: / (hero, tonight's dishes, story band, hours), /menu, /story, /visit. All read sample content from `frontend/src/app/content.ts`.
+- No dish photos were found, so dishes show text only (photos appear automatically if `photos.ts` gets entries).
+
+## Next (supersedes the older list below)
+
+- Admin panel for menu, categories, prices, opening hours, story text and photos; the pages should then read saved records instead of `content.ts`.
+- Owner to give: address (shows a map once set), phone, Instagram, logo, real photos.
+- Replace example hero photo with the owner's own.
+
+## Older next list
 
 - Agree the goal with the user, put the product's name in `frontend/src/app/site.ts`
   and write the design brief.

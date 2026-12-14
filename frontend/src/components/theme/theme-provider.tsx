@@ -41,10 +41,22 @@ function subscribeToSystemTheme(onChange: () => void): () => void {
 const systemPrefersDark = () => window.matchMedia(DARK_QUERY).matches;
 const serverTheme = (): Theme => "system";
 
-export function ThemeProvider({ children }: { children: ReactNode }) {
+export function ThemeProvider({
+  children,
+  lightOnly = false,
+}: {
+  children: ReactNode;
+  lightOnly?: boolean;
+}) {
   const theme = useSyncExternalStore(subscribeToStoredTheme, readStoredTheme, serverTheme);
   const prefersDark = useSyncExternalStore(subscribeToSystemTheme, systemPrefersDark, () => false);
-  const resolvedTheme = theme === "system" ? (prefersDark ? "dark" : "light") : theme;
+  const resolvedTheme = lightOnly
+    ? "light"
+    : theme === "system"
+      ? prefersDark
+        ? "dark"
+        : "light"
+      : theme;
 
   useEffect(() => {
     const root = document.documentElement;
